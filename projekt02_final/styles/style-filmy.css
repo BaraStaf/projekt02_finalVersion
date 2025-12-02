@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+.top-bar {
+  padding: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.btn-home {
+  background: rgb(214, 28, 28);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.filter-container {
+  margin: 20px auto;
+  text-align: center;
+}
+
+#movieFilter {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 2px rgb(214, 28, 28);
+}
+
+.movies-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 50px;
+}
+
+/* Filmy jako karty */
+.movie-card {
+  width: 100%;
+  max-width: 180px;
+  transform: rotate(3deg);
+  transition: transform 0.3s ease;
+  margin: 0 auto;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 5px;
+  display: block;
+}
+
+.movie-card:hover {
+  transform: rotate(0deg) scale(1.1);
+  cursor: pointer;
+}
+
+/* ---------- DESKTOP A TABLET ---------- */
+@media (min-width: 768px) {
+  .movies-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .movie-card {
+    margin: 0;
+  }
+}

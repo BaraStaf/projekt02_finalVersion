@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix - domovská stránka</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body class="homepage">
+    <header class="top-bar">
+      <img src="img/netflix-logo.png" alt="netflix-logo" class="logo-img" />
+      <a href="register.html" class="btn btn-register">Registrace</a>
+    </header>
+    <main class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>Neomezené sledování filmů, TV pořadů a dalšího obsahu</h1>
+        <p class="price">Už od 239 Kč. Zrušte kdykoli.</p>
+        <p class="cta-text">
+          Jste připraveni se dívat? Pro vytvoření nebo obnovení členství zadejte
+          e-mail.
+        </p>
+        <div class="email-form">
+          <input type="email" placeholder="E-mailová adresa" />
+          <a href="" class="btn btn-start">Začít</a>
+        </div>
+      </div>
+    </main>
+    <section class="movie-section">
+      <div class="movie-container">
+        <img src="img/avengers.jpg" alt="Film 1" />
+        <img src="img/bugs-life.jpeg" alt="Film 2" />
+        <img src="img/thor.jpeg" alt="Film 3" />
+      </div>
+      <a href="movies.html" class="btn btn-movies">Najít další filmy</a>
+    </section>
+    <footer class="footer">
+      <p class="text-footer">
+        Potřebujete se poradit? Zavolejte na 123 456 789.
+      </p>
+      <div class="footer-columns-container">
+        <div class="footer-column">
+          <a href="#">Často kladené dotazy</a>
+          <a href="#">Vztahy s investory</a>
+          <a href="#">Jak se dívat</a>
+          <a href="#">Podnikové informace</a>
+          <a href="#">Právní oznámení</a>
+        </div>
+        <div class="footer-column">
+          <a href="#">Centrum zákaznické podpory</a>
+          <a href="#">Kariéra</a>
+          <a href="#">Podmínky používání</a>
+          <a href="#">Kontaktujte nás</a>
+          <a href="#">Uvádí jedině Netflix</a>
+        </div>
+        <div class="footer-column">
+          <a href="#">Účet</a>
+          <a href="#">Uplatněte dárkové poukazy</a>
+          <a href="#">Soukromí</a>
+          <a href="#">Test rychlosti</a>
+          <a href="#">Reklamy</a>
+        </div>
+        <div class="footer-column">
+          <a href="#">Pro média</a>
+          <a href="#">Koupit dárkové poukazy</a>
+          <a href="#">Nastavení souborů cookie</a>
+          <a href="#">Právní záruka</a>
+        </div>
+      </div>
+    </footer>
+    <button id="scrollTopBtn" title="Zpět nahoru">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 512 512"
+        width="32"
+        height="32"
+      >
+        <path
+          d="M256 48a208 208 0 1 1 0 416 208 208 0 1 1 0-416zm0 464a256 256 0 1 0 0-512 256 256 0 1 0 0 512zm11.3-387.3c-6.2-6.2-16.4-6.2-22.6 0l-104 104c-4.6 4.6-5.9 11.5-3.5 17.4s8.3 9.9 14.8 9.9l72 0 0 104c0 13.3 10.7 24 24 24l16 0c13.3 0 24-10.7 24-24l0-104 72 0c6.5 0 12.3-3.9 14.8-9.9s1.1-12.9-3.5-17.4l-104-104z"
+        />
+      </svg>
+    </button>
+
+    <script src="scripts/script.js" defer></script>
+  </body>
+</html>

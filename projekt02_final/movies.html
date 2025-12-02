@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Další filmy</title>
+    <link rel="stylesheet" href="styles/style-filmy.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <a href="index.html" class="btn btn-home">Úvodní stránka</a>
+    </header>
+    <main class="movie-main">
+      <div class="filter-container">
+        <select id="movieFilter">
+          <option value="" selected>Vyberte film</option>
+          <option value="girl">Girl</option>
+          <option value="boy">Boy</option>
+          <option value="harry">Harry</option>
+          <option value="avengers">Avengers</option>
+          <option value="bad">Bad</option>
+        </select>
+      </div>
+      <div id="moviesContainer" class="movies-container">
+        <!-- API -->
+      </div>
+    </main>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
